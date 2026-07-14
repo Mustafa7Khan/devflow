@@ -1,0 +1,18 @@
+{
+  "name": "@devflow/types",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@devflow/tsconfig": "workspace:*",
+    "typescript": "^5.0.0"
+  }
+}
